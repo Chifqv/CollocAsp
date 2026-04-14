@@ -1,7 +1,9 @@
+using CollocAsp.Data;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+builder.Services.AddSingleton<SubjectRepositopy>();
 
 var app = builder.Build();
 
@@ -22,6 +24,6 @@ app.UseAuthorization();
 
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}");
+    pattern: "{controller=Busyness}/{action=Index}/{id?}");
 
 app.Run();

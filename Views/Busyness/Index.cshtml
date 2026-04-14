@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "Предметы";
+}
+@model List<Subject>
+<div class="list-group">
+    @foreach (var sub in @Model)
+    {
+    <div>
+        <a asp-controller="Busyness" asp-action="ChangeType" asp-route-id="@sub.Id" class="list-group-item list-group-item-action active">
+        @sub.Name, @sub.Type
+        </a>
+            <a asp-controller="Busyness" asp-action="Change" >Редактировать</a>
+    </div>
+    }
+</div>
