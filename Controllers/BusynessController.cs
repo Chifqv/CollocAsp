@@ -20,8 +20,7 @@ namespace CollocAsp.Controllers
 		}
 
 		public IActionResult Change()
-		{
-			yf
+		{ 
 			return View();
 		}
 		public bool Check(Subject sub)
